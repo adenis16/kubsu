@@ -1,0 +1,5 @@
+com\mycompany\lab6\Book.class
+com\mycompany\lab6\InvalidBookDataException.class
+com\mycompany\lab6\BookRepository.class
+com\mycompany\lab6\BookNotFoundException.class
+com\mycompany\lab6\Lab6.class
