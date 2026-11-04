@@ -1,0 +1,29 @@
+<ArrayList>
+  <item>
+    <id>1</id>
+    <title>The Glass Meridian</title>
+    <author>Mara Ellison</author>
+    <year>2000</year>
+    <isbn>9791000000008</isbn>
+    <publisher>Northstar Press</publisher>
+    <addedDate>2026-11-04</addedDate>
+  </item>
+  <item>
+    <id>2</id>
+    <title>A Map of Quiet Rivers</title>
+    <author>Jonah Vale</author>
+    <year>2007</year>
+    <isbn>9791000000015</isbn>
+    <publisher>Cedar House</publisher>
+    <addedDate>2026-11-04</addedDate>
+  </item>
+  <item>
+    <id>3</id>
+    <title>The Last Orchard</title>
+    <author>Elena Marlowe</author>
+    <year>2014</year>
+    <isbn>9791000000022</isbn>
+    <publisher>Blue Lantern Books</publisher>
+    <addedDate>2026-11-04</addedDate>
+  </item>
+</ArrayList>

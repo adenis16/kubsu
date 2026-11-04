@@ -1,0 +1,25 @@
+[ {
+  "id" : 1,
+  "title" : "The Glass Meridian",
+  "author" : "Mara Ellison",
+  "year" : 2000,
+  "isbn" : "9791000000008",
+  "publisher" : "Northstar Press",
+  "addedDate" : "2026-11-04"
+}, {
+  "id" : 2,
+  "title" : "A Map of Quiet Rivers",
+  "author" : "Jonah Vale",
+  "year" : 2007,
+  "isbn" : "9791000000015",
+  "publisher" : "Cedar House",
+  "addedDate" : "2026-11-04"
+}, {
+  "id" : 3,
+  "title" : "The Last Orchard",
+  "author" : "Elena Marlowe",
+  "year" : 2014,
+  "isbn" : "9791000000022",
+  "publisher" : "Blue Lantern Books",
+  "addedDate" : "2026-11-04"
+} ]
