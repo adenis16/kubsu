@@ -23,15 +23,6 @@ public class Lab7 {
         int errors = 0;
         int number = 0;
 
-        //List<String> lines = Files.readAllLines(
-        //        Path.of(file), StandardCharsets.UTF_8);
-
-        //List<String> books = new ArrayList<>();
-        //Set<String> isbnList = new HashSet<>();
-
-        //int errors = 0;
-        //int duplicates = 0;
-
         // Чтение через BufferedReader
         try (BufferedReader reader = Files.newBufferedReader(Path.of(file))) {
 
