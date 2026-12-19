@@ -1,0 +1,49 @@
+
+import socket
+
+def recv_exactly(conn, n):
+	data = b""
+	while len(data) < n:
+		resp = conn.recv(n - len(data)) 
+		if not resp:
+			break
+		else:
+			data += resp
+	return data
+
+
+def read_headers(conn):
+	buf = b""
+	while b"\r\n\r\n" not in buf:
+		chunk = conn.recv(1024)
+		if not chunk:
+			break
+		buf += chunk
+	head, _, rest = buf.partition(b"\r\n\r\n")
+	return head.decode("iso-8859-1"), rest
+
+
+HOST = "127.0.0.1"
+PORT = 8888
+
+with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+	s.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+	s.bind((HOST, PORT))
+	s.listen()
+	while True:
+		conn, addr = s.accept()
+		print(f"Адрес клиента {addr}")
+		head, rest = read_headers(conn)
+		print(head)
+		lines = head.split("\r\n")
+		headers = {}
+		for line in lines[1:]:
+			name, value = line.split(":", 1)
+			headers[name.lower()] = value.strip()
+		length = int(headers.get("content-length", 0))
+		body = rest + recv_exactly(conn, length - len(rest))
+		print(body)
+		resp = (b"HTTP/1.1 200 OK\r\n" b"\r\nHello\r\n")
+		conn.sendall(resp)
+		conn.close()
+			
