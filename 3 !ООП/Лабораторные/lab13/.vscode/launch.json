@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "request": "launch",
+            "name": "Лабораторная №13",
+            "mainClass": "Main",
+            "cwd": "${workspaceFolder}",
+            "encoding": "UTF-8"
+        }
+    ]
+}

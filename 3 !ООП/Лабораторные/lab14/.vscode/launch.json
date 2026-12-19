@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "request": "launch",
+            "name": "Лабораторная №14",
+            "mainClass": "Main",
+            "cwd": "${workspaceFolder}",
+            "console": "internalConsole",
+            "shortenCommandLine": "none",
+            "encoding": "UTF-8"
+        }],
+    "env": [{
+            "ETL_DB_URL": "jdbc:postgresql://ep-soft-hat-bjn1iq5p-pooler.c-3.eu-west-2.aws.neon.tech/neondb?sslmode=require&channelBinding=require",
+            "ETL_DB_USER": "neondb_owner",
+            "ETL_DB_PASSWORD": "npg_KawJv8BltLd1"
+        }]    
+}
